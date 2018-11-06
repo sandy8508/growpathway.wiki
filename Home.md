@@ -8,9 +8,10 @@ There must been something wrong, right?
 
 Then I quit from a famous Internet company, joined in a traditional company, which allows me to avoid being overloaded with all kinds of business requirements, and take a breath to think deeply about how to further develop myself.
 
-After deep thinking, I found the problem is that I was not able to summarize all my learning in the past several ways.
+After deep thinking, I found the problem is that I didn't to summarize all my learning in the past several ways.
 If you do not summarize and record them, the experiences and achieved knowledge may disappear from your brain.
+Another point is that "Never understand a detail easily", that means sometimes you think you understand it, but actually you didn't know it at all, or it didn't work as you imagine at all.
 
-Thus I'll try to summary all my learning from the very beginning, and record them here.
+Thus I'll try to summary all my learning from the very beginning, with every details I should know, and record them here.
 
 Take a breath, and let's start
