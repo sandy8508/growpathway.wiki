@@ -14,4 +14,4 @@ Another point is that "Never understand a detail easily", that means sometimes y
 
 Thus I'll try to summary all my learning from the very beginning, with every details I should know, and record them here.
 
-Take a breath, and let's start
+Take a breath, and let's start a problem-driven style of learning way.
